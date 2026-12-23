@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Drone arms -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,36 L74,56 M74,36 L34,56" />
+    <!-- Rotor discs -->
+    <path android:strokeColor="#DCFCE7" android:strokeWidth="3" android:fillColor="#33FFFFFF"
+        android:pathData="M34,36 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:strokeColor="#DCFCE7" android:strokeWidth="3" android:fillColor="#33FFFFFF"
+        android:pathData="M74,36 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:strokeColor="#DCFCE7" android:strokeWidth="3" android:fillColor="#33FFFFFF"
+        android:pathData="M34,56 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path android:strokeColor="#DCFCE7" android:strokeWidth="3" android:fillColor="#33FFFFFF"
+        android:pathData="M74,56 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <!-- Drone body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,42 L63,42 C66,42 68,44 68,47 C68,50 66,52 63,52 L45,52 C42,52 40,50 40,47 C40,44 42,42 45,42 Z" />
+    <!-- Spray droplets -->
+    <path android:fillColor="#FDE68A" android:pathData="M42,61 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path android:fillColor="#FDE68A" android:pathData="M51.5,63 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0" />
+    <path android:fillColor="#FDE68A" android:pathData="M61,61 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <!-- Rice leaf / field curve -->
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M28,78 Q46,66 64,78 Q50,82 28,78 Z" />
+    <path
+        android:fillColor="#86EFAC"
+        android:pathData="M48,79 Q64,67 80,78 Q66,83 48,79 Z" />
+</vector>

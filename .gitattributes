@@ -1,0 +1,5 @@
+ota/index.html -text binary
+ota/version.json -text binary
+app/src/main/assets/index.html -text binary
+*.woff2 binary
+*.png binary
