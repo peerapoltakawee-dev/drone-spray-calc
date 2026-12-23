@@ -1,11 +1,11 @@
 {
-    "webVersion":  1,
-    "versionLabel":  "1.0.0",
-    "sha256":  "3cc58b0b1512f733b957babe5981f6e090fec3b12d8d7a42fc4a1988b4ef118a",
-    "indexUrl":  "https://raw.githubusercontent.com/peerapoltakawee-dev/drone-spray-calc/main/ota/index.html",
-    "notes":  "เวอร์ชันแรกพร้อมระบบอัปเดตในแอป (OTA)",
-    "apkVersionCode":  1,
-    "apkVersionName":  "1.0.0",
-    "apkUrl":  "https://github.com/peerapoltakawee-dev/drone-spray-calc/releases/download/v1.0.0/DroneSprayCalc-v1.0.0.apk",
-    "updatedAt":  "2026-12-23T04:21:06Z"
+  "webVersion": 1,
+  "versionLabel": "1.0.0",
+  "sha256": "fc00a8195117289dbc49dcd367351bc3b4a4d48f79f6ba745d7c1fbf70176279",
+  "indexUrl": "https://raw.githubusercontent.com/peerapoltakawee-dev/drone-spray-calc/main/ota/index.html",
+  "notes": "เวอร์ชันแรกพร้อมระบบอัปเดตในแอป (OTA)",
+  "apkVersionCode": 1,
+  "apkVersionName": "1.0.0",
+  "apkUrl": "https://github.com/peerapoltakawee-dev/drone-spray-calc/releases/download/v1.0.0/DroneSprayCalc-v1.0.0.apk",
+  "updatedAt": "2026-12-23T04:21:06Z"
 }
