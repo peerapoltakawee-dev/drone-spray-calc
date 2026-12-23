@@ -8,7 +8,7 @@
 
     [string]$ApkVersionName = "1.0.0",
 
-    [string]$ApkUrl = ""
+    [string]$ApkUrl = "https://github.com/peerapoltakawee-dev/drone-spray-calc/releases/download/v1.0.0/DroneSprayCalc-v1.0.0.apk"
 )
 
 $ErrorActionPreference = "Stop"
@@ -28,7 +28,13 @@ if (Test-Path $manifestPath) {
     $nextWebVer = [int]$prev.webVersion + 1
 }
 
-Copy-Item -Force $srcHtml $dstHtml
+# Normalize to LF bytes so local and GitHub raw SHA-256 always match identically
+$bytes = [System.IO.File]::ReadAllBytes($srcHtml)
+$text = [System.Text.Encoding]::UTF8.GetString($bytes).Replace("`r`n", "`n")
+$lfBytes = [System.Text.Encoding]::UTF8.GetBytes($text)
+[System.IO.File]::WriteAllBytes($srcHtml, $lfBytes)
+[System.IO.File]::WriteAllBytes($dstHtml, $lfBytes)
+
 $sha = (Get-FileHash -Path $dstHtml -Algorithm SHA256).Hash.ToLower()
 
 $manifest = [ordered]@{
@@ -43,10 +49,11 @@ $manifest = [ordered]@{
     updatedAt      = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
 }
 
-$json = $manifest | ConvertTo-Json -Depth 4
-[System.IO.File]::WriteAllText($manifestPath, $json, [System.Text.UTF8Encoding]::new($false))
+$json = ($manifest | ConvertTo-Json -Depth 4) + "`n"
+$jsonBytes = [System.Text.Encoding]::UTF8.GetBytes($json.Replace("`r`n", "`n"))
+[System.IO.File]::WriteAllBytes($manifestPath, $jsonBytes)
 
-git add ota/version.json ota/index.html app/
+git add ota/version.json ota/index.html app/src/main/assets/index.html
 git commit -m "OTA v$VersionLabel (webVersion $nextWebVer): $Notes"
 git push origin main
 
